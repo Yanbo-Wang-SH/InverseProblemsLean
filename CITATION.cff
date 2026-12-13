@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this library, please cite it as below."
+title: "InverseProblemsLean: a Lean 4 library of analysis for inverse problems"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Yanbo
+    affiliation: Fudan University
+    email: ybwang@fudan.edu.cn
+repository-code: "https://github.com/Yanbo-Wang-SH/InverseProblemsLean"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-13"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - inverse problems
+  - Mittag-Leffler function
+  - fractional calculus
+  - Helmholtz equation
+  - unique continuation
+  - geometric optics
