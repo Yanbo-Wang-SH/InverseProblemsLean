@@ -5,7 +5,6 @@ type: software
 authors:
   - family-names: Wang
     given-names: Yanbo
-    affiliation: Fudan University
     email: ybwang@fudan.edu.cn
 repository-code: "https://github.com/Yanbo-Wang-SH/InverseProblemsLean"
 license: Apache-2.0

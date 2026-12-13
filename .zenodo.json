@@ -2,7 +2,19 @@
   "title": "InverseProblemsLean: a Lean 4 library of analysis for inverse problems",
   "upload_type": "software",
   "description": "Lean 4 + Mathlib library of general-purpose analysis for inverse problems: Mittag-Leffler functions and fractional calculus, contour integrals, ODE flows and ray geometry (eikonal equation, first variation of travel time), elliptic and Helmholtz PDE, Carleman estimates and unique continuation, wave parametrices, harmonic analysis, and verified interval arithmetic with a Krawczyk theorem. No sorry; only the standard axioms.",
-  "creators": [{"name": "Wang, Yanbo", "affiliation": "Fudan University"}],
+  "creators": [
+    {
+      "name": "Wang, Yanbo"
+    }
+  ],
   "license": "Apache-2.0",
-  "keywords": ["Lean 4", "Mathlib", "formal verification", "inverse problems", "fractional calculus", "Helmholtz equation", "unique continuation"]
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "inverse problems",
+    "fractional calculus",
+    "Helmholtz equation",
+    "unique continuation"
+  ]
 }
